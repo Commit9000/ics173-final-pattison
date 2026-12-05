@@ -4,7 +4,7 @@ Track A
 
 **Question:** Which months of a given year would likely need additional flights and why?
 
-**Stakeholder:** An airline network planner using monthly visitor day volume forecasts to determine whether additional flights or flight schedule changes may be needed during specific periods in the year.
+**Stakeholder:** An airline network planner using monthly visitor arrival volume forecasts to determine whether additional flights or flight schedule changes may be needed during specific periods in the year.
 
 **Data sources:**
 | # | Source | URL | How I get it (code or manual) |
