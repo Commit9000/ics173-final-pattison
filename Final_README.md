@@ -1,4 +1,4 @@
-**Maui Island Visitor Arrivals Prediction Models
+## Maui Island Visitor Arrivals Prediction Models
 
 **Question:** Which months of a given year would likely need additional flights and why? 
 
@@ -17,18 +17,19 @@
   - FinalModels.ipynb
  
 ## Results
-| Model | Metric | Value |
+**| Model | Metric | Value |**
 
-| Seasonal Naive Baseline | MAPE | 10.5% |
-##Verdict
-The models predict visitor arrivals to Maui island for the total air market. The seasonal naive baseline, using a one month lag, time trend and month dummies as its features scores a MAPE of 10.5% and an R^2 of -0.175. This means that using the last months visitor arrivals to predict the next month does not have the required context to predict visitor arrivals and seasonal trends compared to other models.
+**| Seasonal Naive Baseline | MAPE | 10.5% |**
 
-| Linear Regression | MAPE | 3.6% |
-##Verdict
-The best performing model is the linear regression prediction model using a one month lag, time trend and month dummies as its features. This model scores a MAPE of 3.6%, with an R^2 of 0.794. However, the linear regression predicts less visitor arrivals for September than the actual data, as 2026 sees higher visitor arrivals for that month than previous years. The model's prediction of September visitor arrivals may also be skewed down from the post Lahaina fire period in which visitor arrivals were lower in September 2023.
+The seasonal naive baseline forecasts visitor arrivals to Maui island by air. It uses a one month lag, time trend and month dummies as its features.
+The model scores a MAPE of 10.5% and an R^2 of -0.175. This means that using the last months visitor arrivals to predict the next month does not have the required context to predict visitor arrivals and seasonal trends compared to other models.
 
-| Gradient Boosting | MAPE | 5.6% |
-##Verdict
+**| Linear Regression | MAPE | 3.6% |**
+
+The linear regression prediction model forecasts visitor arrivals to Maui island by air. It uses a one month lag, time trend and month dummies as its features. This model scores a MAPE of 3.6%, with an R^2 of 0.794. However, the linear regression predicts less visitor arrivals for September than the actual data, as 2026 sees higher visitor arrivals for that month than previous years. The model's prediction of September visitor arrivals may also be skewed down from the post Lahaina fire period in which visitor arrivals were lower in September 2023.
+
+**| Gradient Boosting | MAPE | 5.6% |**
+
 The gradient boosting model performs minimally worse than the linear regression, with a MAPE of 5.6% and an R^2 of 0.613 using the same features as the linear regression model. The gradient boosting model builds 200 decision trees with a relatively slow rate of learning at 0.08 and shallow trees with a depth of 2. Out of the parameters tested, these had the best performance. This model consistently underestimates the drop in visitor arrivals around May, February and September.
  
 ## Ethics and limitations
