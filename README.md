@@ -36,7 +36,7 @@ The gradient boosting model performs minimally worse than the linear regression,
 This project uses monthly visitor arrival and airline capacity data for Maui Island to develop predictive models of tourism trends. Although the dataset does not contain personally identifiable information, such as names or travel dates, there are still ethical limitations to consider. One concern is historical bias in the dataset, since patterns in visitor arrivals from previous years may not reflect current conditions following major events like the COVID pandemic or the 2023 Lahaina wildfires. Relying too heavily on historical trends could cause prediction models to overlook lasting changes in visitor numbers and demand. Inaccurate predictions for Airline network planning could lead to an underallocation of flights that could delay traveler’s plans and congest airports, or an overallocation of flights that could lead to lost profits for airline companies from empty seats. Another limitation is the models were only trained on visitor arrivals by air to Maui island as a whole and not individual airports. Moreover, the model does not account for other metrics related to tourism, such as length of stay or traveler satisfaction. As a result, these models provide insight into one area of flight demand to Maui and decisions regarding airline network planning should use a variety of models and data records for a holistic view of flight demand. 
 
 ## Video
-<link>
+https://docs.google.com/videos/d/1Pl-Xe0PjfTLR8MGLfV4hqDMalIP2E4mHvLAmoeTacq8/play?usp=sharing
  
 ## AI use
 Tool, prompts, and what I changed.
